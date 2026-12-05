@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f6f8f5">
+    <meta name="description" content="AHI-FARMA, votre assistant d'information sur les médicaments.">
+    <title>AHI-FARMA — Santé, en confiance</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></symbol>
+      <symbol id="i-message" viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-9.5A7.5 7.5 0 0 1 10.5 4h2A7.5 7.5 0 0 1 20 11.5Z"/><path d="M8 11h8M8 14.5h5"/></symbol>
+      <symbol id="i-capsule" viewBox="0 0 24 24"><path d="M8.2 20.1a5.8 5.8 0 0 1-4.1-9.9l6.1-6.1a5.8 5.8 0 1 1 8.2 8.2l-6.1 6.1a5.8 5.8 0 0 1-4.1 1.7Z"/><path d="m8 8 8 8"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.8 1l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.8-1l-1.7.7-1.4-2.4L7.1 15a8 8 0 0 1 0-2l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.8-1l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.8 1l1.7-.7 1.4 2.4-1.4 1.1a8 8 0 0 1-.1 2Z" transform="translate(-1 -1) scale(1.08)"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m18 6-12 12M6 6l12 12"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+      <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    </svg>
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navigation principale">
+        <a class="brand" href="#" data-view="home" aria-label="AHI-FARMA, accueil">
+          <span class="brand-mark"><span></span><span></span></span>
+          <span class="brand-name">AHI<span>-</span>FARMA</span>
+        </a>
+        <div class="sidebar-label">ESPACE SANTÉ</div>
+        <nav class="side-nav">
+          <button class="nav-link active" data-view="home"><svg><use href="#i-grid"/></svg><span>Vue d’ensemble</span></button>
+          <button class="nav-link" data-view="catalogue"><svg><use href="#i-search"/></svg><span>Catalogue médicaments</span></button>
+          <button class="nav-link" data-view="assistant"><svg><use href="#i-message"/></svg><span>Assistant santé</span><span class="nav-tag">IA</span></button>
+          <button class="nav-link" data-view="pharmacie"><svg><use href="#i-capsule"/></svg><span>Ma pharmacie</span></button>
+        </nav>
+        <div class="sidebar-label tools-label">OUTILS</div>
+        <nav class="side-nav">
+          <button class="nav-link" data-action="notifications"><svg><use href="#i-bell"/></svg><span>Notifications</span></button>
+          <button class="nav-link" data-view="subscription"><svg><use href="#i-shield"/></svg><span>Mon abonnement</span></button>
+        </nav>
+        <div class="sidebar-spacer"></div>
+        <button class="nav-link" data-action="account"><svg><use href="#i-settings"/></svg><span>Mon compte</span></button>
+        <div class="sidebar-profile" id="sidebar-profile"></div>
+      </aside>
+
+      <section class="workspace">
+        <header class="topbar">
+          <div class="breadcrumbs"><span>Espace personnel</span><span class="crumb-separator">/</span><strong id="page-title">Vue d’ensemble</strong></div>
+          <div class="topbar-actions">
+            <button class="icon-button notification-button" aria-label="Notifications" data-action="notifications"><svg><use href="#i-bell"/></svg><i hidden></i></button>
+            <button class="account-button" id="account-button" data-action="account"></button>
+          </div>
+        </header>
+        <main id="main-content" tabindex="-1"></main>
+      </section>
+    </div>
+
+    <nav class="mobile-nav" aria-label="Navigation mobile">
+      <button class="mobile-nav-link active" data-view="home"><svg><use href="#i-grid"/></svg><span>Accueil</span></button>
+      <button class="mobile-nav-link" data-view="catalogue"><svg><use href="#i-search"/></svg><span>Catalogue</span></button>
+      <button class="mobile-nav-link" data-view="assistant"><svg><use href="#i-message"/></svg><span>Assistant</span></button>
+      <button class="mobile-nav-link" data-view="pharmacie"><svg><use href="#i-capsule"/></svg><span>Pharmacie</span></button>
+    </nav>
+    <div id="modal-root"></div>
+    <div id="toast-root" aria-live="polite"></div>
+    <script src="app.js" defer></script>
+  </body>
+</html>
