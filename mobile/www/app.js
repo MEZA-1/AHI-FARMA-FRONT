@@ -669,7 +669,8 @@ function renderAuthPage() {
   const accountChoice = state.authMode === "login"
     ? `<div class="auth-choice"><span>Pas encore de compte ?</span><button type="button" data-action="choose-account">Créer un compte</button></div>`
     : signup
-      ? `<div class="auth-choice"><span>${professional ? "Vous êtes client ?" : "Vous êtes professionnel de santé ?"}</span><button type="button" data-action="${professional ? "choose-client" : "choose-professional"}">${professional ? "Créer un compte client" : "Créer un compte professionnel"}</button></div>`
+      ? `<div class="auth-choice"><span>${professional ? "Vous êtes client ?" : "Vous êtes professionnel de santé ?"}</span><button type="button" data-action="${professional ? "choose-client" : "choose-professional"}">${professional ? "Créer un compte client" : "Créer un compte professionnel"}</button></div>
+        <div class="auth-choice"><span>Vous avez déjà un compte ?</span><button type="button" data-action="show-login">Retour à la connexion</button></div>`
       : `<div class="auth-choice"><span>Vous avez retrouvé votre accès ?</span><button type="button" data-action="show-login">Retour à la connexion</button></div>`;
   return `<section class="auth-card"><a class="brand auth-brand" href="#" aria-label="AHI-FARMA"><span class="brand-mark"><span></span><span></span></span><span class="brand-name">AHI<span>-</span>FARMA</span></a>
     <div class="eyebrow">SANTÉ, EN CONFIANCE</div><h1>${esc(title)}</h1><p class="auth-subtitle">${esc(subtitle)}</p>${form}${accountChoice}
